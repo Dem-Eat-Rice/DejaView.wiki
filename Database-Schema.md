@@ -11,10 +11,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- unique constraint on `username`
 - unique constraint on `email`
-- SQLAlchemy `Groups` `relationship` via `Users_Groups` table
-- SQLAlchemy `Events` `relationship` via `RSVPs` table
+- SQLAlchemy `Dreams` `relationship` 
+- SQLAlchemy `Fragments` `relationship` 
   
 ## `Dreams`
 
@@ -28,10 +27,10 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-- `leader_id` references `Users` table as a `foreign key`
-- unique constraint on `group_name`
-- SQLAlchemy `Users` `relationship` via `Users_Groups` table
-- SQLAlchemy `Events` `relationship`
+- `dreamer_id` references `Users` table as a `foreign key`
+- unique constraint on `title`
+- SQLAlchemy `Users` `relationship`
+- SQLAlchemy `Fragments` `relationship` via `Dreams_Fragments` table
   
 ## `Fragments`
 
@@ -46,11 +45,9 @@
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `group_id` references `Groups` table as a `foreign key`
-- unique constraint on `event_name`
-- SQLAlchemy `Groups` `relationship`
-- SQLAlchemy `Comments``relationship`
-- SQLAlchemy `Users` `relationship` via `RSVPs` table
+- `user_id` references `Users` table as a `foreign key`
+- SQLAlchemy `Users` `relationship`
+- SQLAlchemy `Dreams` `relationship` via `Dreams_Fragments` table
 
 ## `Dreams_Fragments` (JOINS Dreams & Fragments)
 
@@ -62,10 +59,10 @@
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `user_id` references `Users` table as a `foreign key`
-- `event_id` references `Events` table as a `foreign key`
-- SQLAlchemy `Users` `relationship`
-- SQLAlchemy `Events` `relationship`
+- `dream_id` references `Dreams` table as a `foreign key`
+- `fragment_id` references `Fragments` table as a `foreign key`
+- SQLAlchemy `Dreams` `relationship`
+- SQLAlchemy `Fragments` `relationship`
 
 ## `Images`
 
@@ -76,10 +73,7 @@
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `user_id` references `Users` table as a `foreign key`
-- `event_id` references `Events` table as a `foreign key`
-- SQLAlchemy `Users` `relationship`
-- SQLAlchemy `Events` `relationship`
+- SQLAlchemy `Fragments` `relationship` via `Fragments_Images` table
 
 ## `Fragments_Images`
 
@@ -89,10 +83,10 @@
 | `fragment_id`     | integer   | not null, foreign key          |
 | `image_id`        | integer   | not null, foreign key          |
 
-- `user_id` references `Users` table as a `foreign key`
-- `group_id` references `Groups` table as a `foreign key`
-- SQLAlchemy `Users` `relationship`
-- SQLAlchemy `Groups` `relationship`
+- `fragment_id` references `Fragments` table as a `foreign key`
+- `image_id` references `Images` table as a `foreign key`
+- SQLAlchemy `Fragments` `relationship`
+- SQLAlchemy `Images` `relationship`
 
 ## `Visual Representation of Schema`
 ![Database schema visual](https://www.dropbox.com/s/ldg4s6fm84jefsp/Screen%20Shot%202021-02-01%20at%2011.25.52%20AM.png?raw=1)
