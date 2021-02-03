@@ -89,4 +89,4 @@
 - SQLAlchemy `Images` `relationship`
 
 ## `Visual Representation of Schema`
-![Database schema visual](https://www.dropbox.com/s/uvarnpuyo3xq3dw/DejaView_final.png)
+![Database schema visual](https://github.com/Dem-Eat-Rice/DejaView/blob/main/DejaView_final.png)
