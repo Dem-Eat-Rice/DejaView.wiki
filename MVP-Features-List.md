@@ -31,9 +31,8 @@
 - Logged in users can search their fragments by setting
 - Logged in users can search dreams & fragments by date 
 
-## 6. Images
-- Logged in users can upload images to their dreams
-- Logged in users can upload profile pictures
+## 6. Images & Voice
+- Logged in users can upload images and voice recordings/annotations to their dreams
 
 ## 7. Profiles
 - Logged in users can upload profile pictures
