@@ -90,4 +90,4 @@
 
 ## `Visual Representation of Schema`
 ![Database schema visual]
-(C:\Users\demea\Pictures\DB Schemas)
+(https://app.dbdesigner.net/designer/schema/390842)
