@@ -8,7 +8,7 @@
 
 - Users can sign up, sign in, and log out on the application
 - Users can use a demo login to test the sites features and services
-- Users can't use certain features without logging in (read posted dreams)
+- Users can't use certain features without logging in (creating dreams, fragments, etc.)
 
 ## 3. Dreams and Dream Fragments
 
@@ -25,11 +25,11 @@
 - Logged in users that are the dream owner can delete the record of their dreams
 
 ## 5. Search - Future Feature
-- Users can search their dreams by keywords
-- Users can search their dreams by dream name
-- Users can search their fragments by emotions
-- Users can search their fragments by setting
-- Users can search dreams & fragments by date 
+- Logged in users can search their dreams by keywords
+- Logged in users can search their dreams by dream name
+- Logged in users can search their fragments by emotions
+- Logged in users can search their fragments by setting
+- Logged in users can search dreams & fragments by date 
 
 ## 6. Images
 - Logged in users can upload images to their dreams
