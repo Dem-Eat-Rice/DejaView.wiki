@@ -1,6 +1,6 @@
 # Welcome to the DejaView Wiki!
 
-_An application designed to help everyone who wants to remember and record their dreams!_
+_Using tips to improve one's ability to remember dreams, this app was designed to help everyone quickly jot down, organize, and record those sometimes elusive enigmas we call dreams! _
 
 ## [MVP Feature List] 
 - [MVP-Feature-List](https://github.com/Dem-Eat-Rice/DejaView/wiki/MVP-Features-List)
