@@ -1,4 +1,4 @@
-# Schema for PostgresQL using SQLAlchemy ORM
+![](https://www.dropbox.com/s/uvarnpuyo3xq3dw/DejaView_final.png?dl=0)# Schema for PostgresQL using SQLAlchemy ORM
 
 ## `Users`
 
