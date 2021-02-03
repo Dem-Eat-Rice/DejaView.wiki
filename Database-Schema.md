@@ -33,7 +33,7 @@
 - SQLAlchemy `Users` `relationship` via `Users_Groups` table
 - SQLAlchemy `Events` `relationship`
   
-## `Boards`
+## `Fragments`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
