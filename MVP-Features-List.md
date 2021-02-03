@@ -8,16 +8,16 @@
 
 - Users can sign up, sign in, and log out on the application
 - Users can use a demo login to test the sites features and services
-- Users can't use certain features without logging in (creating dreams, fragments, etc.)
+- Users can't use certain features without logging in (i.e. creating dreams/fragments)
 
-## 3. Dreams and Dream Fragments
+## 3. Dream Fragments
 
 - Logged in users can create new fragments
 - Logged in users can drag an drop to organize their fragments
 - Logged in users can edit existing fragments
 - Logged in users can delete their fragments
 
-## 4. Dreams (timeline of fragments)
+## 4. Dreams (groups of fragments/single fragment)
 - Logged in users can make a record of their dream out of fragments.
 - Logged in users that are the dream owner can view a list of all their recorded dreams
 - Logged in users that are the dream owner can make their dream public/private
@@ -40,8 +40,10 @@
 - Logged in users can view a list of their dreams on a timeline
 
 
-## 8. Timeline - Future Feature
+## 8. Timeline && Voice - Future Feature
 - Users can map out all their dreams and fragments on an interactive timeline
+- Users can play their timeline as a movie
+- Users can input voice annotations and recordings into their dream
 
 ## 9. Production README
 
