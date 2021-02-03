@@ -90,4 +90,4 @@
 
 ## `Visual Representation of Schema`
 ![Database schema visual]
-(https://sqlspy.io/import_db_designer/c3B5LTI3NzI1NDItMjA5ODgwNjQ2M2IzMWExMC0zOTA4NDI=)
+(https://www.dropbox.com/s/ldg4s6fm84jefsp/Screen%20Shot%202021-02-01%20at%2011.25.52%20AM.png?raw=1)
