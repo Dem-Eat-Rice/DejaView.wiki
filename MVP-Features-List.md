@@ -1,1 +1,55 @@
-mvp
+# Minimum Viable Product (MVP) Feature List
+
+## 1. Hosting on Heroku
+
+- Deliver live application to users via hosting service
+
+## 2. New account creation, login, and guest/demo login
+
+- Users can sign up, sign in, and log out on the application
+- Users can use a demo login to test the sites features and services
+- Users can't use certain features without logging in (read posted dreams)
+
+## 3. Dreams and Dream Fragments
+
+- Logged in users can create new fragments
+- Logged in users can drag an drop to organize their fragments
+- Logged in users can edit existing fragments
+- Logged in users can delete their fragments
+
+## 4. Dreams (timeline of fragments)
+- Logged in users can make a record of their dream out of fragments.
+- Logged in users that are the dream owner can view a list of all their recorded dreams
+- Logged in users that are the dream owner can make their dream public/private
+- Logged in users that are the dream owner can edit their recorded dreams
+- Logged in users that are the dream owner can delete the record of their dreams
+
+## 5. Search - Future Feature
+- Users can search their dreams by keywords
+- Users can search their dreams by dream name
+- Users can search their fragments by emotions
+- Users can search their fragments by setting
+- Users can search dreams & fragments by date 
+
+## 6. Images
+- Logged in users can upload images to their dreams
+- Logged in users can upload profile pictures
+
+## 7. Profiles
+- Logged in users can upload profile pictures
+- Logged in users can view a list of their dreams on a timeline
+
+
+## 8. Timeline - Future Feature
+- Users can map out all their dreams and fragments on an interactive timeline
+
+## 9. Production README
+
+- Brief explanation of what the app is and does
+- How to start development environment
+- Technologies used
+- Link to live site
+- Link to Wiki docs
+- Discussion of two features that show off the team's technical abilities
+- Discussion of both challenges faced and the way the team solved them
+- Code snippets to highlight the best code
