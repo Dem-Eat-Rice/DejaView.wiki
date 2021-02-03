@@ -90,4 +90,4 @@
 
 ## `Visual Representation of Schema`
 ![Database schema visual]
-(https://app.dbdesigner.net/designer/schema/390842)
+(https://sqlspy.io/import_db_designer/c3B5LTI3NzI1NDItMjA5ODgwNjQ2M2IzMWExMC0zOTA4NDI=)
