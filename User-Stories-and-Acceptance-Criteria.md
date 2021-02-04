@@ -10,7 +10,7 @@ a form**, so that I can **access my private information**.
 - What routes should we use for login?
   - User will login via `/login` route
 - Where should the user be redirected after login?
-  - User will be redirected to the `/` homepage
+  - User will be redirected to the `/dreams/create` page
 - What happens if the user doesn't exist yet?
   - Display the message ```Invalid Login please try again.```
 - What happens if the user enters the wrong password?
