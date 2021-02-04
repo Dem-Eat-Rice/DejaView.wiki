@@ -30,7 +30,7 @@ Navigation bar, search bar, list of groups, list of events
 ## `/dreams/:id`
 
 Navigation bar, details for specified dream, dream edit form, dream
-delete button
+delete button, create a fragment for that dream
 
 ### API Routes Used
 
@@ -51,7 +51,7 @@ Navigation bar, Create Dream form
 ## `/fragments/:id`
 
 Navigation bar, details for specified fragment, fragment edit form, fragment
-Delete button
+delete button
 
 ### API Routes Used
 
