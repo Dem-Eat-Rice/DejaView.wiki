@@ -17,7 +17,7 @@
 - Logged in users can edit existing fragments
 - Logged in users can delete their fragments
 
-## 4. Dreams (groups of fragments/single fragment)
+## 4. Dreams (collection of fragments/single fragment)
 - Logged in users can make a record of their dream out of fragments.
 - Logged in users that are the dream owner can view a list of all their recorded dreams
 - Logged in users that are the dream owner can make their dream public/private
