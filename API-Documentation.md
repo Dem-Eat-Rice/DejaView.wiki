@@ -24,8 +24,8 @@ Endpoints for the `Users` resource:
 - [Unauthorized](#unauthorized) - `GET /api/auth/unauthorized`
 - [Retrieve All Users](#retrieve-all-users) - `GET /api/users`
 - [Retrieve Single User](#retrieve-single-user) - `GET /api/users/<int:id>`
-- [Retrieve User Groups](#retrieve-user-dreams) - `GET /api/users/<int:id>/dreams`
-- [Retrieve User Events](#retrieve-user-fragments) - `GET /api/users/<int:id>/fragments`
+- [Retrieve User Dreams](#retrieve-user-dreams) - `GET /api/users/<int:id>/dreams`
+- [Retrieve User Fragments](#retrieve-user-fragments) - `GET /api/users/<int:id>/fragments`
 ---
 
 ### Log In
