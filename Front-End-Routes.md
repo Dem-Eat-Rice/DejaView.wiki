@@ -38,7 +38,7 @@ delete button
 - [`DELETE /api/dreams/:id`](./API-Documentation#delete-a-dream)
 - [`PUT /api/dreams/:id`](./API-Documentation#edit-a-dream)
 - [`POST /api/dreams/:id/](./API-Documentation#rsvp-for-a-dream)
-- [`POST /api/dreams/:id/fragment](./API-Documentation#rsvp-for-a-dream)
+- [`POST /api/dreams/:id/fragments](./API-Documentation#rsvp-for-a-dream)
 
 ## `/dreams/create`
 
