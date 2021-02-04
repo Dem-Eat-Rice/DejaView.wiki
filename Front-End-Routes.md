@@ -37,7 +37,7 @@ delete button
 - [`GET /api/dreams/:id`](./API-Documentation#retrieve-a-single-dream)
 - [`DELETE /api/dreams/:id`](./API-Documentation#delete-a-dream)
 - [`PUT /api/dreams/:id`](./API-Documentation#edit-a-dream)
-- [`POST /api/dreams/:id/](./API-Documentation#rsvp-for-a-dream)
+- [`POST /api/dreams/:id/`](./API-Documentation#rsvp-for-a-dream)
 - [`POST /api/dreams/:id/fragments`](./API-Documentation#rsvp-for-a-dream)
 
 ## `/dreams/create`
@@ -46,7 +46,7 @@ Navigation bar, Create Dream form
 
 ### API Routes Used
 
-- [`POST /api/dreams/create]
+- [`POST /api/dreams/create`]
 
 ## `/fragments/:id`
 
@@ -60,11 +60,11 @@ Delete button
 - [`PUT /api/fragments/:id`](./API-Documentation#edit-a-fragment)
 - [`POST /api/dreams/:id/fragments`](./API-Documentation#rsvp-for-a-fragment)
 
-## `/create-`
+## `/fragments/create`
 
-Navigation bar, Create Event form
+Navigation bar, Create fragment form
 
 ### API Routes Used
 
-- [`POST /api/groups/create]
+- [`POST /api/fragments/create`]
 
