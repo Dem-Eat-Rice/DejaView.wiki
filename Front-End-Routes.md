@@ -24,45 +24,43 @@ Navigation bar, search bar, list of groups, list of events
 
 ### API Routes Used
 
-- [`GET /api/users/:id/groups`](./API-Documentation#retrieve-user-groups)
-- [`GET /api/users/:id/events`](./API-Documentation#retrieve-user-events)
+- [`GET /api/users/:id/dreams`](./API-Documentation#retrieve-user-dreams)
+- [`GET /api/users/:id/fragments`](./API-Documentation#retrieve-user-fragments)
 
-## `/groups/:id`
+## `/dreams/:id`
 
-Navigation bar, details for specified group, group edit form, group
+Navigation bar, details for specified dream, dream edit form, dream
 delete button
 
 ### API Routes Used
 
-- [`GET /api/groups/:id`](./API-Documentation#retrieve-a-single-group)
-- [`DELETE /api/groups/:id`](./API-Documentation#delete-a-group)
-- [`PUT /api/groups/:id`](./API-Documentation#edit-a-group)
+- [`GET /api/dreams/:id`](./API-Documentation#retrieve-a-single-dream)
+- [`DELETE /api/dreams/:id`](./API-Documentation#delete-a-dream)
+- [`PUT /api/dreams/:id`](./API-Documentation#edit-a-dream)
+- [`POST /api/dreams/:id/](./API-Documentation#rsvp-for-a-dream)
+- [`POST /api/dreams/:id/fragment](./API-Documentation#rsvp-for-a-dream)
 
-## `/create-group`
+## `/dreams/create`
 
-Navigation bar, Create Group form
-
-### API Routes Used
-
-- [`POST /api/groups/create]
-
-## `/events/:id`
-
-Navigation bar, details for specified event, Event Edit form, Event
-Delete button, RSVP button, Comments Section, Add/Edit Comment Field
+Navigation bar, Create Dream form
 
 ### API Routes Used
 
-- [`GET /api/events/:id`](./API-Documentation#retrieve-a-single-event)
-- [`DELETE /api/events/:id`](./API-Documentation#delete-an-event)
-- [`PUT /api/events/:id`](./API-Documentation#edit-an-event)
-- [`POST /api/events/:id/rsvps`](./API-Documentation#rsvp-for-an-event)
-- [`DELETE /api/events/:id/rsvps`](./API-Documentation#remove-rsvp-for-an-event)
-- [`POST /api/events/:id/comments`](./API-Documentation#comment-on-an-event)
-- [`DELETE /api/events/:id/comments`](./API-Documentation#remove-comment-for-an-event)
-- [`PUT /api/events/:id/comments`](./API-Documentation#edit-comment-for-an-event)
+- [`POST /api/dreams/create]
 
-## `/create-event`
+## `/fragments/:id`
+
+Navigation bar, details for specified fragment, fragment edit form, fragment
+Delete button
+
+### API Routes Used
+
+- [`GET /api/fragments/:id`](./API-Documentation#retrieve-a-single-fragment)
+- [`DELETE /api/fragments/:id`](./API-Documentation#delete-a-fragment)
+- [`PUT /api/fragments/:id`](./API-Documentation#edit-a-fragment)
+- [`POST /api/dreams/:id/fragments](./API-Documentation#rsvp-for-a-fragment)
+
+## `/create-`
 
 Navigation bar, Create Event form
 
