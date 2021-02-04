@@ -39,10 +39,11 @@
 - Logged in users can view a list of their dreams on a timeline
 
 
-## 8. Timeline && Voice - Future Feature
+## 8. Timeline && Voice && Template - Future Feature
 - Users can map out all their dreams and fragments on an interactive timeline
 - Users can play their timeline as a movie
 - Users can input voice annotations and recordings into their dream
+- Users can use templates to organize their fragments into a dream
 
 ## 9. Production README
 
