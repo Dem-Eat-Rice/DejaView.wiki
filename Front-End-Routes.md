@@ -58,7 +58,7 @@ Delete button
 - [`GET /api/fragments/:id`](./API-Documentation#retrieve-a-single-fragment)
 - [`DELETE /api/fragments/:id`](./API-Documentation#delete-a-fragment)
 - [`PUT /api/fragments/:id`](./API-Documentation#edit-a-fragment)
-- [`POST /api/dreams/:id/fragments](./API-Documentation#rsvp-for-a-fragment)
+- [`POST /api/dreams/:id/fragments`](./API-Documentation#rsvp-for-a-fragment)
 
 ## `/create-`
 
