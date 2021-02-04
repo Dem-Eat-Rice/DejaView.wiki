@@ -319,7 +319,7 @@ Endpoints for the `Fragments` resource:
 
 - `Fragments`
   - [Retrieve All Fragments](#retrieve-all-fragments) - `GET /api/fragments`
-  - [Retrieve a Single Fragment](#retrieve-a-single-fragment) - `GET /api/fragment/:id`
+  - [Retrieve a Single Fragment](#retrieve-a-single-fragment) - `GET /api/fragments/:id`
   - [Create a Fragment](#create-an-fragment) - `POST /api/fragments`
   - [Edit a Fragment](#edit-an-fragment) - `PUT /api/fragments/:id`
   - [Delete a Fragment](#delete-an-fragment) - `DELETE /api/fragments/:id`
