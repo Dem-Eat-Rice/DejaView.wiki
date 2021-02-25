@@ -31,17 +31,14 @@
 - Logged in users can search their fragments by setting
 - Logged in users can search dreams & fragments by date 
 
-## 6. Images
-- Logged in users can upload images to their dreams
-
-## 7. Profiles
+## 6. Profile - (User Home Page)
 - Logged in users can upload profile pictures
 - Logged in users can view a list of their dreams on a timeline
 
+## 7. Images - Future Feature
+- Logged in users can upload images to their dreams
 
 ## 8. Timeline && Voice && Template - Future Feature
-- Users can map out all their dreams and fragments on an interactive timeline
-- Users can play their timeline as a movie
 - Users can input voice annotations and recordings into their dream
 - Users can use templates to organize their fragments into a dream
 
